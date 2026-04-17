@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Image Changer</title>
+</head>
+<body>
+
+<img id="randomImage" src="https://picsum.photos/id/237/300/200" width="300">
+
+<script>
+    const images = [
+        "https://picsum.photos/id/237/300/200",
+        "https://picsum.photos/id/1025/300/200"
+    ];
+
+    function changeImage() {
+        const randomIndex = Math.floor(Math.random() * images.length);
+        document.getElementById("randomImage").src = images[randomIndex];
+    }
+
+    setInterval(changeImage, 3000);
+</script>
+
+</body>
+</html>
